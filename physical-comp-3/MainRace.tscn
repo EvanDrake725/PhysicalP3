@@ -2,21 +2,29 @@
 
 [ext_resource type="Script" uid="uid://dlkr23rr6tqhv" path="res://main_race.gd" id="1_joa2f"]
 [ext_resource type="Texture2D" uid="uid://cwbrg7yonb8qh" path="res://RobloxScreenShot20240316_021918359.png" id="2_8f73e"]
+[ext_resource type="Texture2D" uid="uid://ba5pmcia2ebfy" path="res://RobloxScreenShot20240413_022613063.png" id="3_wn27o"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_1d3v7"]
+[sub_resource type="PlaneMesh" id="PlaneMesh_wn27o"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_joa2f"]
 
 [sub_resource type="Curve3D" id="Curve3D_8f73e"]
 closed = true
 _data = {
-"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0.059567634, 0, -3.0111058, 0, 0, 0, 0, 0, 0, -1.4764526, 0, -2.656294, 0, 0, 0, 0, 0, 0, -2.186076, 0, -1.1831517, 0, 0, 0, 0, 0, 0, -2.248954, 0, 0.5370113, 0, 0, 0, 0, 0, 0, -2.1815848, 0, 1.8664328, 0, 0, 0, 0, 0, 0, -1.3731527, 0, 2.5625823, 0, 0, 0, 0, 0, 0, -0.3311742, 0, 2.7961295, 0, 0, 0, 0, 0, 0, 1.155442, 0, 2.3559835, 0, 0, 0, 0, 0, 0, 1.4922888, 0, 1.2601088, 0, 0, 0, 0, 0, 0, 2.0132782, 0, 0.029495854, 0, 0, 0, 0, 0, 0, 1.6315186, 0, -1.5514373, 0, 0, 0, 0, 0, 0, 0.67038316, 0, -2.8134892),
-"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0.059567634, 0, -8.834517, 0, 0, 0, 0, 0, 0, -0.38809097, 0, -6.505785, 0, 0, 0, 0, 0, 0, -2.2510483, 0, -7.1265073, 0, 0, 0, 0, 0, 0, -2.6559353, 0, -8.025988, 0, 0, 0, 0, 0, 0, -4.8109074, 0, -8.60589, 0, 0, 0, 0, 0, 0, -6.7616544, 0, -7.201408, 0, 0, 0, 0, 0, 0, -9.743987, 0, -7.2446737, 0, 0, 0, 0, 0, 0, -12.0188465, 0, -7.910418, 0, 0, 0, 0, 0, 0, -15.144899, 0, -7.2151937, 0, 0, 0, 0, 0, 0, -17.847202, 0, -5.991872, 0, 0, 0, 0, 0, 0, -19.032679, 0, -1.7390363, 0, 0, 0, 0, 0, 0, -18.689495, 0, 2.5689003, 0, 0, 0, 0, 0, 0, -14.980497, 0, 5.422464, 0, 0, 0, 0, 0, 0, -10.315332, 0, 5.9800076, 0, 0, 0, 0, 0, 0, -6.057171, 0, 2.6458826, 0, 0, 0, 0, 0, 0, -3.892139, 0, -0.73981714, 0, 0, 0, 0, 0, 0, -0.7156739, 0, -2.454983, 0, 0, 0, 0, 0, 0, 0.91706705, 0, -5.3872533, 0, 0, 0, 0, 0, 0, 4.3174014, 0, -6.893738, 0, 0, 0, 0, 0, 0, 6.2219715, 0, -5.73009, 0, 0, 0, 0, 0, 0, 6.387783, 0, -3.0608654, 0, 0, 0, 0, 0, 0, 4.5302587, 0, -0.17649126, 0, 0, 0, 0, 0, 0, 4.094286, 0, 2.6720324, 0, 0, 0, 0, 0, 0, 5.5692782, 0, 5.311536, 0, 0, 0, 0, 0, 0, 8.288008, 0, 7.2210474, 0, 0, 0, 0, 0, 0, 11.554624, 0, 6.810728, 0, 0, 0, 0, 0, 0, 13.740798, 0, 5.674472, 0, 0, 0, 0, 0, 0, 15.078082, 0, 3.6873822, 0, 0, 0, 0, 0, 0, 14.795408, 0, 0.9435979, 0, 0, 0, 0, 0, 0, 16.383476, 0, -0.8105407, 0, 0, 0, 0, 0, 0, 16.916306, 0, -2.7567956, 0, 0, 0, 0, 0, 0, 16.048101, 0, -4.899414, 0, 0, 0, 0, 0, 0, 12.78907, 0, -6.456706, 0, 0, 0, 0, 0, 0, 9.793739, 0, -8.832909, 0, 0, 0, 0, 0, 0, 5.402416, 0, -9.395541, 0, 0, 0, 0, 0, 0, 2.9933832, 0, -10.30755),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
-point_count = 12
+point_count = 36
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wn27o"]
 atlas = ExtResource("2_8f73e")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wn27o"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2brwo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_467hm"]
+atlas = ExtResource("3_wn27o")
 
 [node name="Node3D" type="Node3D" unique_id=1224466429]
 script = ExtResource("1_joa2f")
@@ -25,14 +33,15 @@ script = ExtResource("1_joa2f")
 transform = Transform3D(1, 0, 0, 0, -0.52732664, 0.84966266, 0, -0.84966266, -0.52732664, 0, 3.635295, -6.9717116)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=54900473]
+transform = Transform3D(9.916713, 0, 0, 0, 1, 0, 0, 0, 2.7516713, -0.6682606, -0.44122028, -1.8934048)
 visible = false
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1322425691]
-transform = Transform3D(5.5111485, 0, 0, 0, 0.3846407, 0, 0, 0, 7.138879, 0, 0, 0)
-mesh = SubResource("BoxMesh_1d3v7")
+transform = Transform3D(2.3868196, 0, 0, 0, 0.3846406, 0, 0, 0, 4.5857277, 0, 0, 0)
+mesh = SubResource("PlaneMesh_wn27o")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=535142395]
-transform = Transform3D(5.5111485, 0, 0, 0, 0.3846407, 0, 0, 0, 7.138879, 0, 0, 0)
+transform = Transform3D(5.511148, 0, 0, 0, 0.38464066, 0, 0, 0, 9.48669, 0, 0, 0)
 shape = SubResource("BoxShape3D_joa2f")
 
 [node name="Path3D" type="Path3D" parent="." unique_id=532766605]
@@ -40,7 +49,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3928952, 0)
 curve = SubResource("Curve3D_8f73e")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=887633317]
-transform = Transform3D(-0.22506724, 0, 0.97434205, 0, 0.9999997, 0, -0.97434205, 0, -0.22506724, 0.059567634, 0, -3.0111058)
+transform = Transform3D(-0.9820087, 0, 0.18877426, 0, 0.9999997, 0, -0.18877426, 0, -0.9820087, 0.059567634, 0, -8.834517)
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="Path3D/PathFollow3D" unique_id=1455073064]
 transform = Transform3D(-0.22506765, 0, -0.9743437, 0, 1.0000004, 0, 0.9743442, 0, -0.22506775, 0.14881968, -0.2366004, -0.026759624)
@@ -53,5 +62,23 @@ shape = SubResource("BoxShape3D_joa2f")
 transform = Transform3D(0.060258925, 0, 0, 0, 0.060258925, 0, 0, 0, 0.9999999, 0, 0, 0)
 texture = SubResource("AtlasTexture_wn27o")
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1237048553]
-transform = Transform3D(1, 0, 0, 0, 0.826, 0.5636703, 0, -0.5636703, 0.826, 0, 2.9580884, 4.767207)
+[node name="GoalLine" type="Area3D" parent="Path3D" unique_id=1865360875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.3928952, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Path3D/GoalLine" unique_id=1563898479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2760792, 1.3280208, -7.2985086)
+shape = SubResource("BoxShape3D_wn27o")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1254588129]
+transform = Transform3D(0.9999999, 0, -1.1920929e-07, 0, 1, 0, -1.0430813e-07, 0, 0.9999994, 1.7136335e-07, 1.156295, -3.1500843)
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=1237048553]
+transform = Transform3D(1.0000001, -5.4494112e-08, 1.0602491e-07, -2.765806e-08, 0.8894005, 0.45712897, 1.0259035e-07, -0.4571294, 0.88940096, 9.060758e-08, 2.2174883, 2.1975718)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=593956896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -7.1054274e-15, 0, 1, 4.352891e-07, 0, 3.6514692)
+shape = SubResource("SphereShape3D_2brwo")
+
+[node name="Sprite3D" type="Sprite3D" parent="Player" unique_id=762496945]
+transform = Transform3D(0.06744313, 0, 0, 0, 0.06744313, 0, 0, 0, 0.9999999, 0, 0, 0)
+texture = SubResource("AtlasTexture_467hm")

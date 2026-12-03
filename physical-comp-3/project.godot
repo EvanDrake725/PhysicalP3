@@ -14,6 +14,10 @@ config/name="PhysicalComp3"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+MainGame="*uid://k8yfsd03qbid"
+
 [dotnet]
 
 project/assembly_name="PhysicalComp3"

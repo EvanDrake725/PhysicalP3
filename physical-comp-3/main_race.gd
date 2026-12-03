@@ -8,6 +8,6 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	const move_speed:=4.0
+	const move_speed:=5.0
 	$Path3D/PathFollow3D.progress+=move_speed*delta
 	pass
