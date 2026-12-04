@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ba5pmcia2ebfy"
-path.s3tc="res://.godot/imported/RobloxScreenShot20240413_022613063.png-68a5157bcd171d9df5a0930063d8410e.s3tc.ctex"
+path.s3tc="res://.godot/imported/RobloxScreenShot20240413_022613063.png-926094d6dbe319288c2a68f7e06293ba.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://RobloxScreenShot20240413_022613063.png"
-dest_files=["res://.godot/imported/RobloxScreenShot20240413_022613063.png-68a5157bcd171d9df5a0930063d8410e.s3tc.ctex"]
+source_file="res://Assets/RobloxScreenShot20240413_022613063.png"
+dest_files=["res://.godot/imported/RobloxScreenShot20240413_022613063.png-926094d6dbe319288c2a68f7e06293ba.s3tc.ctex"]
 
 [params]
 

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cghg8kucsiqos"]
+
+[ext_resource type="Texture2D" uid="uid://ba5pmcia2ebfy" path="res://Assets/RobloxScreenShot20240413_022613063.png" id="1_5mj4t"]
+[ext_resource type="Script" uid="uid://32748xxqqv17" path="res://Scripts/player.gd" id="1_eovys"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2brwo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_467hm"]
+atlas = ExtResource("1_5mj4t")
+
+[node name="Player" type="CharacterBody3D" unique_id=352588406]
+transform = Transform3D(0.9999999, 0, -1.1920929e-07, 0, 1, 0, -1.0430813e-07, 0, 0.9999994, 0, 0, 0)
+script = ExtResource("1_eovys")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=501537936]
+transform = Transform3D(1.0000001, -5.4494112e-08, 1.0602491e-07, -2.765806e-08, 0.8894005, 0.45712897, 1.0259035e-07, -0.4571294, 0.88940096, 9.060758e-08, 2.2174883, 2.1975718)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=882559327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -7.1054274e-15, 0, 1, 4.352891e-07, 0, 3.6514692)
+shape = SubResource("SphereShape3D_2brwo")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=662708800]
+transform = Transform3D(0.06744313, 0, 0, 0, 0.06744313, 0, 0, 0, 0.9999999, 0, 0, 0)
+texture = SubResource("AtlasTexture_467hm")
