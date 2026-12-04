@@ -7,12 +7,8 @@ var turn_degrees = 10.0
 var moving = false
 
 func _ready() -> void:
-	var err = udp.bind(listen_port)
-	if err != OK:
-		print("Error binding to port: ", err)
-	else:
-		print("Listening for Arduino on UDP port ", listen_port)
-
+	udp.bind(listen_port)
+	
 func _physics_process(_delta: float) -> void:
 	while udp.get_available_packet_count() > 0:
 		var packet = udp.get_packet()
