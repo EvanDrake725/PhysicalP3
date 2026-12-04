@@ -4,6 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://b3sll4a8wfmym" path="res://Characters/o_racer.tscn" id="2_wn27o"]
 [ext_resource type="PackedScene" uid="uid://cghg8kucsiqos" path="res://Characters/player.tscn" id="3_2brwo"]
 [ext_resource type="Script" uid="uid://cvkdi0g5o85l" path="res://Scripts/goal_line.gd" id="3_467hm"]
+[ext_resource type="Texture2D" uid="uid://dvhvsduqwjmbh" path="res://Assets/forest.jpg" id="5_467hm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2brwo"]
+albedo_color = Color(0.2828958, 0.19016284, 0, 1)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_wn27o"]
 
@@ -19,18 +23,36 @@ point_count = 36
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wn27o"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3kih3"]
+albedo_texture = ExtResource("5_467hm")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2brwo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jilax"]
+albedo_texture = ExtResource("5_467hm")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjkxi"]
+albedo_texture = ExtResource("5_467hm")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5tw6u"]
+albedo_texture = ExtResource("5_467hm")
+uv1_scale = Vector3(3, 2, 1)
+
 [node name="Node3D" type="Node3D" unique_id=1224466429]
 script = ExtResource("1_joa2f")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=924970034]
-transform = Transform3D(1, 0, 0, 0, -0.52732664, 0.84966266, 0, -0.84966266, -0.52732664, 0, 3.635295, -6.9717116)
+transform = Transform3D(1, 0, 0, 0, 0.7197519, 0.69423145, 0, -0.69423145, 0.7197519, 0, 18.056892, -6.9717116)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=54900473]
-transform = Transform3D(9.916713, 0, 0, 0, 1, 0, 0, 0, 2.7516713, -0.6682606, -0.44122028, -1.8934048)
-visible = false
+transform = Transform3D(13.871634, 0, 0, 0, 1, 0, 0, 0, 3.7965555, -1.5383668, -0.44122028, -3.4892817)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1322425691]
 transform = Transform3D(2.3868196, 0, 0, 0, 0.3846406, 0, 0, 0, 4.5857277, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_2brwo")
 mesh = SubResource("PlaneMesh_wn27o")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=535142395]
@@ -38,7 +60,7 @@ transform = Transform3D(5.511148, 0, 0, 0, 0.38464066, 0, 0, 0, 9.48669, 0, 0, 0
 shape = SubResource("BoxShape3D_joa2f")
 
 [node name="Path3D" type="Path3D" parent="." unique_id=532766605]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3928952, 0)
+transform = Transform3D(1.5708296, 0, 0, 0, 1, 0, 0, 0, 1.550242, 0, 1.3928952, 0)
 curve = SubResource("Curve3D_8f73e")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=887633317]
@@ -57,5 +79,53 @@ shape = SubResource("BoxShape3D_wn27o")
 
 [node name="Player" parent="." unique_id=352588406 groups=["player"] instance=ExtResource("3_2brwo")]
 transform = Transform3D(0.9999999, 0, 1.0430807e-07, 0, 1, 0, -1.0430812e-07, 0, 0.9999994, 1.7136335e-07, 1.156295, -3.1500843)
+
+[node name="Wall" type="StaticBody3D" parent="." unique_id=1770271925]
+transform = Transform3D(13.871634, 0, 0, 0, 1, 0, 0, 0, 3.7965555, -1.5383668, -0.44122028, -3.4892817)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall" unique_id=1306664556]
+transform = Transform3D(5.732852, 0, 0, 0, 20.740702, 0, 0, 0, 0.4983668, 0, 8.202429, -4.3743663)
+material_override = SubResource("StandardMaterial3D_3kih3")
+mesh = SubResource("BoxMesh_2brwo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall" unique_id=947452610]
+transform = Transform3D(5.5111465, 0, 0, 0, 39.61233, 0, 0, 0, 1.1392176, 0, 0, -4.541177)
+shape = SubResource("BoxShape3D_joa2f")
+
+[node name="Wall2" type="StaticBody3D" parent="." unique_id=1284387670]
+transform = Transform3D(13.871634, 0, 0, 0, 1, 0, 0, 0, 3.7965555, -1.5383668, -0.44122028, 31.265007)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall2" unique_id=812446207]
+transform = Transform3D(5.732852, 0, 0, 0, 20.740702, 0, 0, 0, 0.4983668, 0, 8.202429, -4.3743663)
+material_override = SubResource("StandardMaterial3D_jilax")
+mesh = SubResource("BoxMesh_2brwo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall2" unique_id=1517092630]
+transform = Transform3D(5.5111465, 0, 0, 0, 25.0631, 0, 0, 0, 0.62468916, 0, 6.7586994, -4.4414945)
+shape = SubResource("BoxShape3D_joa2f")
+
+[node name="Wall3" type="StaticBody3D" parent="." unique_id=946805749]
+transform = Transform3D(-0.5455652, 0, 3.7936177, 0, 1, 0, -13.860901, 0, -0.14931685, -18.965454, -0.44122028, -3.4892817)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall3" unique_id=927207227]
+transform = Transform3D(5.732852, 0, 0, 0, 20.740702, 0, 0, 0, 0.4983668, 0, 8.202429, -4.3743663)
+material_override = SubResource("StandardMaterial3D_wjkxi")
+mesh = SubResource("BoxMesh_2brwo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall3" unique_id=1265426834]
+transform = Transform3D(5.5111465, 0, 0, 0, 39.61233, 0, 0, 0, 1.1392176, 0, 0, -4.541177)
+shape = SubResource("BoxShape3D_joa2f")
+
+[node name="Wall4" type="StaticBody3D" parent="." unique_id=525483220]
+transform = Transform3D(0.10555768, 0, -3.7964454, 0, 1, 0, 13.871232, 0, 0.028890299, 15.231056, -0.44122028, -3.4892817)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall4" unique_id=864099094]
+transform = Transform3D(5.732852, 0, 0, 0, 20.740702, 0, 0, 0, 0.4983668, 0, 8.202429, -4.3743663)
+material_override = SubResource("StandardMaterial3D_5tw6u")
+mesh = SubResource("BoxMesh_2brwo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall4" unique_id=756836003]
+transform = Transform3D(5.5111465, 0, 0, 0, 39.61233, 0, 0, 0, 1.1392176, 0, 0, -4.541177)
+shape = SubResource("BoxShape3D_joa2f")
 
 [connection signal="body_entered" from="Path3D/GoalLine" to="Path3D/GoalLine" method="_on_body_entered"]

@@ -13,5 +13,13 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("enemy"):
-		print("hi")
+		MainGame.enemyLapsCompleted+=1
+		print("call")
+		if MainGame.enemyLapsCompleted==3:
+			get_tree().change_scene_to_file("res://BadEnd.tscn")
+	if body.is_in_group("player"):
+		MainGame.enemyLapsCompleted+=1
+		print("call")
+		if MainGame.enemyLapsCompleted==3:
+			get_tree().change_scene_to_file("res://GoodEnd.tscn")
 	pass # Replace with function body.

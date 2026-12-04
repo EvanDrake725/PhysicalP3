@@ -15,6 +15,20 @@ script = ExtResource("1_eovys")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=501537936]
 transform = Transform3D(1.0000001, -5.4494112e-08, 1.0602491e-07, -2.765806e-08, 0.8894005, 0.45712897, 1.0259035e-07, -0.4571294, 0.88940096, 9.060758e-08, 2.2174883, 2.1975718)
 
+[node name="RichTextLabel" type="RichTextLabel" parent="Camera3D" unique_id=1161040669]
+anchors_preset = -1
+anchor_left = 0.013
+anchor_top = 0.77800006
+anchor_right = 0.22200002
+anchor_bottom = 0.88100004
+offset_left = 0.024000168
+offset_top = -0.14404297
+offset_right = -159.32509
+offset_bottom = 0.11199951
+scale = Vector2(2.9599996, 1)
+text = "Template"
+fit_content = true
+
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=882559327]
 transform = Transform3D(1, 0, 0, 0, 1, 0, -7.1054274e-15, 0, 1, 4.352891e-07, 0, 3.6514692)
 shape = SubResource("SphereShape3D_2brwo")

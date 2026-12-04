@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://beu41t2lpufch"]
+
+[ext_resource type="Script" uid="uid://cbhoj8wstlvs" path="res://Scripts/title_screen.gd" id="1_fnlyl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkhjh"]
+
+[node name="TitleScreen" type="Node2D" unique_id=236852580]
+script = ExtResource("1_fnlyl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=778031123]
+texture = SubResource("AtlasTexture_pkhjh")

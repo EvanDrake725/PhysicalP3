@@ -10,6 +10,7 @@ func _ready() -> void:
 	udp.bind(listen_port)
 	
 func _physics_process(_delta: float) -> void:
+	$Camera3D/RichTextLabel.text="Laps: {laps} / 3".format({"laps": MainGame.lapsCompleted})
 	while udp.get_available_packet_count() > 0:
 		var packet = udp.get_packet()
 		var data_str = packet.get_string_from_utf8().strip_edges()
