@@ -9,6 +9,7 @@ const int SW_Pin = 2;
 int currentStateCLK;
 int lastStateCLK;
 bool pressed=false;
+int rotVal;
 
 char ssid[] = "TheRez";
 char pass[] = "DaCr1b!!";
@@ -29,13 +30,13 @@ void setup() {
 
 void loop() {
   int sensorVal = analogRead(pressure_pin);
-  if (sensorVal >= 505) {
+  if (sensorVal >= 505 && !pressed) {
     udp.beginPacket(godotIP, godotPort);
     udp.print("Forward");
     udp.endPacket();
     pressed = true;
   }
-  else if (sensorVal < 490) { 
+  else if (sensorVal < 504 && pressed) {
     udp.beginPacket(godotIP, godotPort);
     udp.print("Stop");
     udp.endPacket();
@@ -43,8 +44,16 @@ void loop() {
   }
   currentStateCLK = digitalRead(CLK_PIN);
   if (currentStateCLK != lastStateCLK && currentStateCLK == LOW) {
+    int dtValue = digitalRead(DT_PIN); 
+    if (dtValue == HIGH) {
+      Serial.println("call");
+      rotVal=1;
+    } else {
+      Serial.println("ball");
+      rotVal=2;
+    }
     udp.beginPacket(godotIP, godotPort);
-    if (digitalRead(DT_PIN) == HIGH) {
+    if (rotVal==1){
       udp.print("L");
     } else {
       udp.print("R");

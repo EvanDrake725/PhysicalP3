@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://beu41t2lpufch"]
 
 [ext_resource type="Script" uid="uid://cbhoj8wstlvs" path="res://Scripts/title_screen.gd" id="1_fnlyl"]
+[ext_resource type="Texture2D" uid="uid://dwcin6jxuvkjx" path="res://Assets/screens.png" id="2_pkhjh"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pkhjh"]
+atlas = ExtResource("2_pkhjh")
+region = Rect2(0, 0, 590.125, 341.125)
 
 [node name="TitleScreen" type="Node2D" unique_id=236852580]
 script = ExtResource("1_fnlyl")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=778031123]
+position = Vector2(541, 311)
+scale = Vector2(2.084099, 2.084099)
 texture = SubResource("AtlasTexture_pkhjh")

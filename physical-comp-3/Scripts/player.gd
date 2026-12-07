@@ -1,9 +1,9 @@
 extends CharacterBody3D
-var SPEED = 5.0
+var SPEED = 10.0
 var target_velocity = Vector3.ZERO
 var udp = PacketPeerUDP.new()
 var listen_port = 4242
-var turn_degrees = 10.0
+var turn_amount = 10.0
 var moving = false
 
 func _ready() -> void:
@@ -15,9 +15,11 @@ func _physics_process(_delta: float) -> void:
 		var packet = udp.get_packet()
 		var data_str = packet.get_string_from_utf8().strip_edges()
 		if data_str == "L":
-			rotate_y(deg_to_rad(turn_degrees))
+			rotate_y(deg_to_rad(turn_amount))
+			print("balls")
 		elif data_str == "R":
-			rotate_y(deg_to_rad(-turn_degrees))
+			rotate_y(deg_to_rad(-turn_amount))
+			print("balls")
 		elif data_str == "Forward":
 			moving= true
 		elif data_str == "Stop":

@@ -1,5 +1,13 @@
 [gd_scene format=3 uid="uid://7lnl2lprsxv0"]
 
+[ext_resource type="Texture2D" uid="uid://dwcin6jxuvkjx" path="res://Assets/screens.png" id="1_fhllt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63q0l"]
+atlas = ExtResource("1_fhllt")
+region = Rect2(0, 338.5, 1280.625, 705.375)
+
 [node name="BadEnd" type="Node2D" unique_id=1197242066]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=930513483]
+position = Vector2(573, 336)
+texture = SubResource("AtlasTexture_63q0l")

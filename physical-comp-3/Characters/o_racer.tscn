@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b3sll4a8wfmym"]
 
-[ext_resource type="Texture2D" uid="uid://cwbrg7yonb8qh" path="res://Assets/RobloxScreenShot20240316_021918359.png" id="1_s5k1k"]
+[ext_resource type="Texture2D" uid="uid://c545w62gtpu2d" path="res://Assets/pokey.png" id="1_s5k1k"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_joa2f"]
 
@@ -11,9 +11,9 @@ atlas = ExtResource("1_s5k1k")
 transform = Transform3D(-0.22506765, 0, -0.9743437, 0, 1.0000004, 0, 0.9743442, 0, -0.22506775, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=499485362]
-transform = Transform3D(0.8552879, 0, 0, 0, 0.3846407, 0, 0, 0, 0.8483336, 0, 0, 0)
+transform = Transform3D(0.3970814, 0, -2.9802322e-08, 0, 0.3846407, 0, 1.4901161e-08, 0, 0.9533161, 0, 0.09406798, 0)
 shape = SubResource("BoxShape3D_joa2f")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=277031358]
-transform = Transform3D(0.060258925, 0, 0, 0, 0.060258925, 0, 0, 0, 0.9999999, 0, 0, 0)
+transform = Transform3D(0.114849, 0, -2.9802322e-08, 0, 0.116286464, 0, 5.5879354e-09, 0, 0.79073685, 0.5004827, 0, -0.11560853)
 texture = SubResource("AtlasTexture_wn27o")
