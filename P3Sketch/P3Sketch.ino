@@ -33,12 +33,14 @@ void loop() {
   if (sensorVal >= 505 && !pressed) {
     udp.beginPacket(godotIP, godotPort);
     udp.print("Forward");
+    Serial.println("cologne");
     udp.endPacket();
     pressed = true;
   }
   else if (sensorVal < 504 && pressed) {
     udp.beginPacket(godotIP, godotPort);
     udp.print("Stop");
+    Serial.println("cool");
     udp.endPacket();
     pressed = false;
   }

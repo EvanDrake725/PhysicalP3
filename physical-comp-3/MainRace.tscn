@@ -71,7 +71,7 @@ rotation_mode = 0
 transform = Transform3D(-0.22506759, 0, -0.9743436, 0, 1.0000001, 0, 0.9743441, 0, -0.22506751, 3.40511, -0.2366004, -1.3426495)
 
 [node name="GoalLine" type="Area3D" parent="Path3D" unique_id=1865360875]
-transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1, 7.1478114, -1.3928952, -2.926589)
+transform = Transform3D(1.0000004, 0, 0, 0, 1, 0, 0, 0, 1.3741447, 7.1478124, -1.3928952, -2.926589)
 script = ExtResource("3_467hm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Path3D/GoalLine" unique_id=1563898479]

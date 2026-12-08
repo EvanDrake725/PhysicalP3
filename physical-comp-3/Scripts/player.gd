@@ -14,10 +14,10 @@ func _physics_process(_delta: float) -> void:
 	while udp.get_available_packet_count() > 0:
 		var packet = udp.get_packet()
 		var data_str = packet.get_string_from_utf8().strip_edges()
-		if data_str == "L":
+		if data_str == "R":
 			rotate_y(deg_to_rad(turn_amount))
 			print("balls")
-		elif data_str == "R":
+		elif data_str == "L":
 			rotate_y(deg_to_rad(-turn_amount))
 			print("balls")
 		elif data_str == "Forward":
